@@ -1,6 +1,6 @@
 # Introduction #
 
-One of the sample scripts included in the source of python-directadmin is called da\_console. This little script provides an interactive console to interact with a Directadmin Server.
+One of the sample scripts included in the source of python-directadmin is called [da\_console](https://github.com/el-barto/python-directadmin/blob/master/scripts/da_console). This little script provides an interactive console to interact with a Directadmin Server.
 
 Currently the commands available within this console are very few. In the future some more could be added, and the console itself could be refined.
 
