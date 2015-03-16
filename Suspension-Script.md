@@ -1,6 +1,6 @@
 ## Introduction ##
 
-The python-directadmin source includes a little script file called [da\_suspension](http://code.google.com/p/python-directadmin/source/browse/trunk/scripts/da_suspension). The main purpose of it is being a sample of the usage of the API. However it may be useful to suspend/unsuspend users from command line.
+The python-directadmin source includes a little script file called [da\_suspension](https://github.com/el-barto/python-directadmin/blob/master/scripts/da_suspension). The main purpose of it is being a sample of the usage of the API. However it may be useful to suspend/unsuspend users from command line.
 
 
 ## Usage ##
