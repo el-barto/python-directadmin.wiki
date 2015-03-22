@@ -22,9 +22,9 @@ print api.list_all_users()
 
 ### Create an EndUser (regular user)
 ```
-import directadmin
+from directadmin import Api, EndUser
 
-api = directadmin.Api("admin", "password", "hostname.com")
+api = Api("admin", "password", "hostname.com")
 user = EndUser('username', \
                'email@domain.com', \
                'userpassword', \
